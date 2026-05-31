@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --color-academic-blue: #2563eb;
+  --color-academic-violet: #7c3aed;
+  --color-academic-teal: #0d9488;
+  --color-academic-green: #16a34a;
+  --color-academic-orange: #f97316;
+  --color-academic-gold: #eab308;
+  --color-academic-red: #dc2626;
+  
+  --color-bg-main: #f8fafc;
+  --color-bg-card: #ffffff;
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-bg-main)] text-slate-800 antialiased selection:bg-academic-blue selection:text-white font-sans;
+  }
+}
+
+@layer components {
+  .academic-card {
+    @apply bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden transition-all duration-300;
+  }
+  
+  .academic-btn {
+    @apply font-bold rounded-xl transition-all duration-200 flex items-center justify-center;
+  }
+  
+  .academic-btn-primary {
+    @apply bg-academic-blue text-white hover:bg-blue-700 shadow-md hover:shadow-lg active:scale-[0.98];
+  }
+  
+  .academic-btn-outline {
+    @apply bg-white text-slate-700 border-2 border-slate-200 hover:border-academic-blue hover:text-academic-blue active:scale-[0.98];
+  }
+  
+  .academic-btn-success {
+    @apply bg-academic-green text-white hover:bg-green-700 shadow-md hover:shadow-lg active:scale-[0.98];
+  }
+}
+
+/* Custom Scrollbar for a clean look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
